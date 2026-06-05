@@ -1,0 +1,144 @@
+:root {
+  --black: #000000;
+  --dark-gray: #4d4e53;
+  --light-gray: #f7f7f7;
+  --dark-teal: rgba(0, 22, 22, 0.4);
+}
+
+*,
+*::before,
+*::after {
+  margin: 0;
+  padding: 0;
+  box-sizing: inherit;
+}
+
+html {
+  font-size: 100%;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  overflow-x: hidden;
+}
+
+header {
+  color: var(--black);
+  font-size: 1.797rem;
+  padding: 0.875rem 0 1.3125rem;
+}
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  min-width: 18.875rem;
+  height: 100%;
+  border-right: 0.1875rem solid var(--dark-teal);
+}
+
+nav header {
+  text-align: center;
+}
+
+nav ul {
+  height: 88%;
+  padding: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+}
+
+nav li {
+  width: 100%;
+  list-style: none;
+  color: var(--dark-gray);
+  padding: 0.797rem 1.875rem;
+  border-top: 0.0625rem solid;
+}
+
+nav a {
+  cursor: pointer;
+  text-decoration: none;
+  color: var(--dark-gray);
+}
+
+main {
+  margin-top: 0;
+  margin-left: 18.875rem;
+  padding: 1.1875rem 2.25rem;
+}
+
+article {
+  line-height: 1.5;
+  font-size: 0.969rem;
+  margin-top: -0.1875rem;
+  padding-left: 0.9375rem;
+  color: var(--dark-gray);
+}
+
+article p,
+article li,
+article code {
+  margin-bottom: 1rem;
+}
+
+article ul {
+  margin-left: 3.75rem;
+}
+
+code {
+  display: block;
+  width: 100%;
+  font-size: 0.8125rem;
+  font-family: monospace;
+  white-space: pre-line;
+  word-break: normal;
+  word-wrap: normal;
+  line-height: 2;
+  text-align: left;
+  padding: 0.9375rem;
+  margin-left: 0.625rem;
+  border-radius: 0.3125rem;
+  background: var(--light-gray);
+}
+
+@media only screen and (max-width: 50.9375rem) {
+  nav {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    max-height: 17.1875rem;
+    margin: 0;
+    padding: 0;
+    z-index: 1;
+    border: none;
+    border-bottom: 0.125rem solid;
+  }
+
+  nav ul {
+    height: 12.8125rem;
+    border-top: 0.0625rem solid;
+    border-bottom: 0.0625rem solid;
+  }
+
+  main {
+    position: relative;
+    margin-left: 0;
+    margin-top: 16.875rem;
+    padding: 1.25rem 1.875rem;
+  }
+
+  article {
+    padding-left: 0;
+  }
+
+  article ul {
+    margin-left: 1rem;
+  }
+
+  code {
+    margin-left: 0;
+  }
+}
